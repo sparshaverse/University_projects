@@ -230,7 +230,7 @@ with st.expander("View All Analysis Charts"):
         )
 
         st.image(
-            str(BASE_DIR / "city_all_pollutants_comparison,2.png")
+            str(BASE_DIR / "city_all_pollutants_comparison,2.png"),
             caption="All Pollutants City Comparison"
         )
 
