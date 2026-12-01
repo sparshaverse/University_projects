@@ -1,6 +1,10 @@
 
 import streamlit as st
 from backend import load_data_from_database
+from pathlib import Path
+
+
+BASE_DIR = Path(__file__).resolve().parent.parent
 
 # ==================================================
 # 1. PAGE CONFIGURATION
@@ -190,48 +194,48 @@ with st.expander("View All Analysis Charts"):
 
     with col1:
         st.image(
-            "../pollutant_Average_chart.png",
+            str(BASE_DIR / "pollutant_Average_chart.png"),
             caption="Pollutant Average Analysis"
         )
 
         st.image(
-            "../city_pm10_comparison.png",
+            str(BASE_DIR / "city_pm10_comparison.png"),
             caption="City-wise PM10 Comparison"
         )
 
         st.image(
-            "../top_three_cities_by_pollutant.png",
+            str(BASE_DIR / "top_three_cities_by_pollutant.png"),
             caption="Top Three Cities by Pollutant"
         )
 
         st.image(
-            "../pollutant_concentration_range.png",
+            str(BASE_DIR / "pollutant_concentration_range.png"),
             caption="Pollutant Concentration Range"
         )
 
         st.image(
-            "../pollutant_data_availability.png",
+            str(BASE_DIR / "pollutant_data_availability.png"),
             caption="Pollutant Data Availability"
         )
 
     with col2:
         st.image(
-            "../city_pm25_comparison.png",
+            str(BASE_DIR / "city_pm25_comparison.png"),
             caption="City-wise PM2.5 Comparison"
         )
 
         st.image(
-            "../pm10_pm25_comparison.png",
+            str(BASE_DIR / "pm10_pm25_comparison.png"),
             caption="PM10 and PM2.5 Comparison"
         )
 
         st.image(
-            "../city_all_pollutants_comparison,2.png",
+            str(BASE_DIR / "city_all_pollutants_comparison,2.png")
             caption="All Pollutants City Comparison"
         )
 
         st.image(
-            "../bottom_three_cities_by_pollutant.png",
+            str(BASE_DIR / "bottom_three_cities_by_pollutant.png"),
             caption="Bottom Three Cities by Pollutant"
         )
 
