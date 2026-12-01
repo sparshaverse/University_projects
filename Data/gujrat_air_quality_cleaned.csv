@@ -1,0 +1,148 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,pollutant_min,pollutant_max,pollutant_avg
+India,Gujarat,Rajkot,"Mavdi, Rajkot - Nexteng Enviro ",2026-11-25 14:00:00,22.248853,70.776774,CO,47.0,49.0,49.0
+India,Gujarat,Surat,"Science Center, Surat - SMC",2026-11-25 14:00:00,21.170046,72.795405,PM2.5,42.0,220.0,141.0
+India,Gujarat,Surat,"Science Center, Surat - SMC",2026-11-25 14:00:00,21.170046,72.795405,PM10,,,
+India,Gujarat,Surat,"Katargam, Surat - Nexteng Enviro",2026-11-25 14:00:00,21.217779,72.834787,PM10,59.0,139.0,100.0
+India,Gujarat,Surat,"Katargam, Surat - Nexteng Enviro",2026-11-25 14:00:00,21.217779,72.834787,NO2,13.0,92.0,58.0
+India,Gujarat,Vadodara,"Bapunagar, Vadodara - Nexteng Enviro",2026-11-25 14:00:00,22.320153,73.216285,PM10,33.0,152.0,90.0
+India,Gujarat,Vadodara,"Bapunagar, Vadodara - Nexteng Enviro",2026-11-25 14:00:00,22.320153,73.216285,CO,97.0,101.0,99.0
+India,Gujarat,Vapi,"Phase-1 GIDC, Vapi - GPCB",2026-11-25 14:00:00,20.362421,72.918013,NH3,3.0,4.0,3.0
+India,Gujarat,Vatva,"Phase-4 GIDC, Vatva - GPCB",2026-11-25 14:00:00,22.969611,72.6435,PM10,36.0,421.0,160.0
+India,Gujarat,Vatva,"Phase-4 GIDC, Vatva - GPCB",2026-11-25 14:00:00,22.969611,72.6435,NO2,21.0,32.0,28.0
+India,Gujarat,Vatva,"Phase-4 GIDC, Vatva - GPCB",2026-11-25 14:00:00,22.969611,72.6435,NH3,5.0,5.0,5.0
+India,Gujarat,Vatva,"Phase-4 GIDC, Vatva - GPCB",2026-11-25 14:00:00,22.969611,72.6435,CO,31.0,32.0,31.0
+India,Gujarat,Ahmedabad,"Chandkheda, Ahmedabad - IITM",2026-11-25 14:00:00,23.107969,72.574648,PM10,71.0,500.0,176.0
+India,Gujarat,Ahmedabad,"Chandkheda, Ahmedabad - IITM",2026-11-25 14:00:00,23.107969,72.574648,NO2,11.0,121.0,59.0
+India,Gujarat,Ahmedabad,"Gyaspur, Ahmedabad - IITM",2026-11-25 14:00:00,22.977134,72.553024,PM2.5,41.0,302.0,127.0
+India,Gujarat,Ahmedabad,"Gyaspur, Ahmedabad - IITM",2026-11-25 14:00:00,22.977134,72.553024,NH3,4.0,21.0,11.0
+India,Gujarat,Ahmedabad,"Raikhad, Ahmedabad - IITM",2026-11-25 14:00:00,23.020509,72.579261,CO,33.0,81.0,58.0
+India,Gujarat,Ahmedabad,"SAC ISRO Bopal, Ahmedabad - IITM",2026-11-25 14:00:00,23.041137,72.456691,SO2,3.0,13.0,5.0
+India,Gujarat,Ahmedabad,"Rakhial, Ahmedabad - IITM",2026-11-25 14:00:00,23.016834,72.625775,PM10,64.0,453.0,172.0
+India,Gujarat,Ahmedabad,"Rakhial, Ahmedabad - IITM",2026-11-25 14:00:00,23.016834,72.625775,NH3,7.0,42.0,19.0
+India,Gujarat,Ahmedabad,"Maninagar, Ahmedabad - GPCB",2026-11-25 14:00:00,23.002657,72.591912,CO,28.0,39.0,33.0
+India,Gujarat,Ankleshwar,"GIDC, Ankleshwar - GPCB",2026-11-25 14:00:00,21.613267,73.010555,NH3,4.0,4.0,4.0
+India,Gujarat,Bhavnagar,"Vidhyanagar, Bhavnagar - Nexteng Enviro",2026-11-25 14:00:00,21.755417,72.139056,OZONE,11.0,63.0,35.0
+India,Gujarat,Gandhinagar,"IIPHG Lekawada, Gandhinagar - IITM",2026-11-25 14:00:00,23.243639,72.68994,NO2,11.0,75.0,37.0
+India,Gujarat,Gandhinagar,"Sector-10, Gandhinagar - GPCB",2026-11-25 14:00:00,23.221714,72.654328,SO2,5.0,28.0,12.0
+India,Gujarat,Mehsana,"Sadanand Nagar, Mehsana - Nexteng Enviro",2026-11-25 14:00:00,23.59315,72.372792,PM2.5,46.0,415.0,134.0
+India,Gujarat,Mehsana,"Sadanand Nagar, Mehsana - Nexteng Enviro",2026-11-25 14:00:00,23.59315,72.372792,CO,50.0,55.0,53.0
+India,Gujarat,Nandesari,"GIDC, Nandesari - Nandesari Ind. Association",2026-11-25 14:00:00,22.410802,73.097923,PM2.5,40.0,82.0,62.0
+India,Gujarat,Ahmedabad,"Chandkheda, Ahmedabad - IITM",2026-11-25 14:00:00,23.107969,72.574648,CO,21.0,32.0,28.0
+India,Gujarat,Ahmedabad,"Chandkheda, Ahmedabad - IITM",2026-11-25 14:00:00,23.107969,72.574648,OZONE,12.0,43.0,29.0
+India,Gujarat,Ahmedabad,"Gyaspur, Ahmedabad - IITM",2026-11-25 14:00:00,22.977134,72.553024,NO2,18.0,92.0,52.0
+India,Gujarat,Ahmedabad,"Gyaspur, Ahmedabad - IITM",2026-11-25 14:00:00,22.977134,72.553024,OZONE,1.0,25.0,13.0
+India,Gujarat,Ahmedabad,"Raikhad, Ahmedabad - IITM",2026-11-25 14:00:00,23.020509,72.579261,PM10,66.0,273.0,119.0
+India,Gujarat,Ahmedabad,"Raikhad, Ahmedabad - IITM",2026-11-25 14:00:00,23.020509,72.579261,OZONE,10.0,35.0,23.0
+India,Gujarat,Ahmedabad,"SAC ISRO Bopal, Ahmedabad - IITM",2026-11-25 14:00:00,23.041137,72.456691,NH3,1.0,9.0,5.0
+India,Gujarat,Ahmedabad,"SAC ISRO Bopal, Ahmedabad - IITM",2026-11-25 14:00:00,23.041137,72.456691,CO,19.0,28.0,23.0
+India,Gujarat,Ahmedabad,"Rakhial, Ahmedabad - IITM",2026-11-25 14:00:00,23.016834,72.625775,OZONE,18.0,46.0,30.0
+India,Gujarat,Ahmedabad,"SVPI Airport Hansol, Ahmedabad - IITM",2026-11-25 14:00:00,23.076793,72.627874,PM2.5,53.0,383.0,156.0
+India,Gujarat,Ahmedabad,"SVPI Airport Hansol, Ahmedabad - IITM",2026-11-25 14:00:00,23.076793,72.627874,PM10,101.0,439.0,209.0
+India,Gujarat,Ahmedabad,"SVPI Airport Hansol, Ahmedabad - IITM",2026-11-25 14:00:00,23.076793,72.627874,CO,7.0,22.0,18.0
+India,Gujarat,Ahmedabad,"SVPI Airport Hansol, Ahmedabad - IITM",2026-11-25 14:00:00,23.076793,72.627874,OZONE,16.0,51.0,31.0
+India,Gujarat,Ahmedabad,"Maninagar, Ahmedabad - GPCB",2026-11-25 14:00:00,23.002657,72.591912,NO2,23.0,44.0,37.0
+India,Gujarat,Ahmedabad,"Maninagar, Ahmedabad - GPCB",2026-11-25 14:00:00,23.002657,72.591912,SO2,27.0,106.0,65.0
+India,Gujarat,Ankleshwar,"GIDC, Ankleshwar - GPCB",2026-11-25 14:00:00,21.613267,73.010555,CO,55.0,80.0,69.0
+India,Gujarat,Bhavnagar,"Vidhyanagar, Bhavnagar - Nexteng Enviro",2026-11-25 14:00:00,21.755417,72.139056,PM10,89.0,185.0,131.0
+India,Gujarat,Gandhinagar,"IIPHG Lekawada, Gandhinagar - IITM",2026-11-25 14:00:00,23.243639,72.68994,PM2.5,49.0,122.0,84.0
+India,Gujarat,Gandhinagar,"Sector-10, Gandhinagar - GPCB",2026-11-25 14:00:00,23.221714,72.654328,OZONE,41.0,45.0,43.0
+India,Gujarat,Gandhinagar,"GIFT City, Gandhinagar - IITM",2026-11-25 14:00:00,23.163798,72.677768,PM2.5,50.0,117.0,72.0
+India,Gujarat,Gandhinagar,"GIFT City, Gandhinagar - IITM",2026-11-25 14:00:00,23.163798,72.677768,SO2,3.0,20.0,9.0
+India,Gujarat,Nandesari,"GIDC, Nandesari - Nandesari Ind. Association",2026-11-25 14:00:00,22.410802,73.097923,PM10,45.0,84.0,66.0
+India,Gujarat,Nandesari,"GIDC, Nandesari - Nandesari Ind. Association",2026-11-25 14:00:00,22.410802,73.097923,SO2,3.0,37.0,11.0
+India,Gujarat,Rajkot,"Mavdi, Rajkot - Nexteng Enviro ",2026-11-25 14:00:00,22.248853,70.776774,NO2,56.0,77.0,70.0
+India,Gujarat,Rajkot,"Mavdi, Rajkot - Nexteng Enviro ",2026-11-25 14:00:00,22.248853,70.776774,OZONE,22.0,25.0,23.0
+India,Gujarat,Surat,"Science Center, Surat - SMC",2026-11-25 14:00:00,21.170046,72.795405,NH3,,,
+India,Gujarat,Surat,"Katargam, Surat - Nexteng Enviro",2026-11-25 14:00:00,21.217779,72.834787,PM2.5,45.0,101.0,73.0
+India,Gujarat,Surat,"Katargam, Surat - Nexteng Enviro",2026-11-25 14:00:00,21.217779,72.834787,SO2,28.0,100.0,55.0
+India,Gujarat,Vadodara,"Bapunagar, Vadodara - Nexteng Enviro",2026-11-25 14:00:00,22.320153,73.216285,NO2,13.0,21.0,17.0
+India,Gujarat,Vapi,"Phase-1 GIDC, Vapi - GPCB",2026-11-25 14:00:00,20.362421,72.918013,NO2,13.0,30.0,21.0
+India,Gujarat,Vapi,"Phase-1 GIDC, Vapi - GPCB",2026-11-25 14:00:00,20.362421,72.918013,CO,,,
+India,Gujarat,Vatva,"Phase-4 GIDC, Vatva - GPCB",2026-11-25 14:00:00,22.969611,72.6435,OZONE,9.0,27.0,18.0
+India,Gujarat,Ahmedabad,"Raikhad, Ahmedabad - IITM",2026-11-25 14:00:00,23.020509,72.579261,NO2,19.0,149.0,70.0
+India,Gujarat,Ahmedabad,"Rakhial, Ahmedabad - IITM",2026-11-25 14:00:00,23.016834,72.625775,NO2,62.0,196.0,122.0
+India,Gujarat,Ahmedabad,"Rakhial, Ahmedabad - IITM",2026-11-25 14:00:00,23.016834,72.625775,SO2,3.0,63.0,23.0
+India,Gujarat,Ahmedabad,"SVPI Airport Hansol, Ahmedabad - IITM",2026-11-25 14:00:00,23.076793,72.627874,NO2,11.0,110.0,57.0
+India,Gujarat,Ahmedabad,"SAC ISRO Satellite, Ahmedabad - IITM",2026-11-25 14:00:00,23.023389,72.515201,PM10,78.0,447.0,156.0
+India,Gujarat,Ahmedabad,"SAC ISRO Satellite, Ahmedabad - IITM",2026-11-25 14:00:00,23.023389,72.515201,SO2,5.0,46.0,12.0
+India,Gujarat,Ankleshwar,"GIDC, Ankleshwar - GPCB",2026-11-25 14:00:00,21.613267,73.010555,NO2,22.0,23.0,23.0
+India,Gujarat,Bhavnagar,"Vidhyanagar, Bhavnagar - Nexteng Enviro",2026-11-25 14:00:00,21.755417,72.139056,SO2,9.0,14.0,10.0
+India,Gujarat,Bhavnagar,"Vidhyanagar, Bhavnagar - Nexteng Enviro",2026-11-25 14:00:00,21.755417,72.139056,CO,51.0,87.0,74.0
+India,Gujarat,Gandhinagar,"IIPHG Lekawada, Gandhinagar - IITM",2026-11-25 14:00:00,23.243639,72.68994,PM10,68.0,131.0,103.0
+India,Gujarat,Gandhinagar,"IIPHG Lekawada, Gandhinagar - IITM",2026-11-25 14:00:00,23.243639,72.68994,SO2,2.0,5.0,3.0
+India,Gujarat,Gandhinagar,"IIPHG Lekawada, Gandhinagar - IITM",2026-11-25 14:00:00,23.243639,72.68994,CO,26.0,32.0,30.0
+India,Gujarat,Gandhinagar,"IIPHG Lekawada, Gandhinagar - IITM",2026-11-25 14:00:00,23.243639,72.68994,OZONE,2.0,31.0,17.0
+India,Gujarat,Gandhinagar,"Sector-10, Gandhinagar - GPCB",2026-11-25 14:00:00,23.221714,72.654328,PM2.5,40.0,500.0,155.0
+India,Gujarat,Mehsana,"Sadanand Nagar, Mehsana - Nexteng Enviro",2026-11-25 14:00:00,23.59315,72.372792,PM10,36.0,400.0,115.0
+India,Gujarat,Mehsana,"Sadanand Nagar, Mehsana - Nexteng Enviro",2026-11-25 14:00:00,23.59315,72.372792,NH3,0.0,1.0,1.0
+India,Gujarat,Mehsana,"Sadanand Nagar, Mehsana - Nexteng Enviro",2026-11-25 14:00:00,23.59315,72.372792,SO2,20.0,82.0,32.0
+India,Gujarat,Rajkot,"Mavdi, Rajkot - Nexteng Enviro ",2026-11-25 14:00:00,22.248853,70.776774,SO2,6.0,10.0,8.0
+India,Gujarat,Surat,"Science Center, Surat - SMC",2026-11-25 14:00:00,21.170046,72.795405,NO2,2.0,9.0,5.0
+India,Gujarat,Surat,"Katargam, Surat - Nexteng Enviro",2026-11-25 14:00:00,21.217779,72.834787,NH3,1.0,2.0,1.0
+India,Gujarat,Surat,"Katargam, Surat - Nexteng Enviro",2026-11-25 14:00:00,21.217779,72.834787,CO,43.0,50.0,46.0
+India,Gujarat,Surat,"Katargam, Surat - Nexteng Enviro",2026-11-25 14:00:00,21.217779,72.834787,OZONE,1.0,131.0,68.0
+India,Gujarat,Vadodara,"Bapunagar, Vadodara - Nexteng Enviro",2026-11-25 14:00:00,22.320153,73.216285,NH3,3.0,7.0,5.0
+India,Gujarat,Vapi,"Phase-1 GIDC, Vapi - GPCB",2026-11-25 14:00:00,20.362421,72.918013,PM2.5,62.0,97.0,83.0
+India,Gujarat,Vapi,"Phase-1 GIDC, Vapi - GPCB",2026-11-25 14:00:00,20.362421,72.918013,OZONE,3.0,17.0,10.0
+India,Gujarat,Vatva,"Phase-4 GIDC, Vatva - GPCB",2026-11-25 14:00:00,22.969611,72.6435,SO2,16.0,53.0,30.0
+India,Gujarat,Ahmedabad,"SAC ISRO Satellite, Ahmedabad - IITM",2026-11-25 14:00:00,23.023389,72.515201,NO2,27.0,71.0,46.0
+India,Gujarat,Ahmedabad,"SAC ISRO Satellite, Ahmedabad - IITM",2026-11-25 14:00:00,23.023389,72.515201,OZONE,16.0,54.0,33.0
+India,Gujarat,Ahmedabad,"Maninagar, Ahmedabad - GPCB",2026-11-25 14:00:00,23.002657,72.591912,NH3,,,
+India,Gujarat,Ahmedabad,"Maninagar, Ahmedabad - GPCB",2026-11-25 14:00:00,23.002657,72.591912,OZONE,31.0,45.0,38.0
+India,Gujarat,Ankleshwar,"GIDC, Ankleshwar - GPCB",2026-11-25 14:00:00,21.613267,73.010555,PM2.5,72.0,173.0,128.0
+India,Gujarat,Ankleshwar,"GIDC, Ankleshwar - GPCB",2026-11-25 14:00:00,21.613267,73.010555,PM10,107.0,172.0,141.0
+India,Gujarat,Ankleshwar,"GIDC, Ankleshwar - GPCB",2026-11-25 14:00:00,21.613267,73.010555,SO2,6.0,6.0,6.0
+India,Gujarat,Ankleshwar,"GIDC, Ankleshwar - GPCB",2026-11-25 14:00:00,21.613267,73.010555,OZONE,16.0,30.0,23.0
+India,Gujarat,Bhavnagar,"Vidhyanagar, Bhavnagar - Nexteng Enviro",2026-11-25 14:00:00,21.755417,72.139056,NH3,4.0,9.0,7.0
+India,Gujarat,Gandhinagar,"IIPHG Lekawada, Gandhinagar - IITM",2026-11-25 14:00:00,23.243639,72.68994,NH3,5.0,21.0,12.0
+India,Gujarat,Gandhinagar,"GIFT City, Gandhinagar - IITM",2026-11-25 14:00:00,23.163798,72.677768,OZONE,26.0,51.0,40.0
+India,Gujarat,Mehsana,"Sadanand Nagar, Mehsana - Nexteng Enviro",2026-11-25 14:00:00,23.59315,72.372792,NO2,7.0,22.0,14.0
+India,Gujarat,Mehsana,"Sadanand Nagar, Mehsana - Nexteng Enviro",2026-11-25 14:00:00,23.59315,72.372792,OZONE,20.0,24.0,22.0
+India,Gujarat,Nandesari,"GIDC, Nandesari - Nandesari Ind. Association",2026-11-25 14:00:00,22.410802,73.097923,NO2,14.0,63.0,43.0
+India,Gujarat,Nandesari,"GIDC, Nandesari - Nandesari Ind. Association",2026-11-25 14:00:00,22.410802,73.097923,NH3,,,
+India,Gujarat,Rajkot,"Mavdi, Rajkot - Nexteng Enviro ",2026-11-25 14:00:00,22.248853,70.776774,NH3,3.0,5.0,4.0
+India,Gujarat,Ahmedabad,"Chandkheda, Ahmedabad - IITM",2026-11-25 14:00:00,23.107969,72.574648,PM2.5,47.0,500.0,166.0
+India,Gujarat,Ahmedabad,"Chandkheda, Ahmedabad - IITM",2026-11-25 14:00:00,23.107969,72.574648,SO2,16.0,120.0,45.0
+India,Gujarat,Ahmedabad,"Gyaspur, Ahmedabad - IITM",2026-11-25 14:00:00,22.977134,72.553024,PM10,82.0,221.0,137.0
+India,Gujarat,Ahmedabad,"Gyaspur, Ahmedabad - IITM",2026-11-25 14:00:00,22.977134,72.553024,CO,43.0,99.0,72.0
+India,Gujarat,Ahmedabad,"Raikhad, Ahmedabad - IITM",2026-11-25 14:00:00,23.020509,72.579261,NH3,6.0,48.0,18.0
+India,Gujarat,Ahmedabad,"Raikhad, Ahmedabad - IITM",2026-11-25 14:00:00,23.020509,72.579261,SO2,23.0,42.0,30.0
+India,Gujarat,Ahmedabad,"SAC ISRO Bopal, Ahmedabad - IITM",2026-11-25 14:00:00,23.041137,72.456691,NO2,9.0,51.0,29.0
+India,Gujarat,Ahmedabad,"Rakhial, Ahmedabad - IITM",2026-11-25 14:00:00,23.016834,72.625775,PM2.5,32.0,321.0,126.0
+India,Gujarat,Ahmedabad,"SVPI Airport Hansol, Ahmedabad - IITM",2026-11-25 14:00:00,23.076793,72.627874,NH3,3.0,24.0,10.0
+India,Gujarat,Vadodara,"Bapunagar, Vadodara - Nexteng Enviro",2026-11-25 14:00:00,22.320153,73.216285,SO2,10.0,12.0,11.0
+India,Gujarat,Vapi,"Phase-1 GIDC, Vapi - GPCB",2026-11-25 14:00:00,20.362421,72.918013,SO2,14.0,29.0,19.0
+India,Gujarat,Vatva,"Phase-4 GIDC, Vatva - GPCB",2026-11-25 14:00:00,22.969611,72.6435,PM2.5,8.0,406.0,147.0
+India,Gujarat,Ahmedabad,"Gyaspur, Ahmedabad - IITM",2026-11-25 14:00:00,22.977134,72.553024,SO2,11.0,112.0,61.0
+India,Gujarat,Ahmedabad,"Raikhad, Ahmedabad - IITM",2026-11-25 14:00:00,23.020509,72.579261,PM2.5,30.0,340.0,117.0
+India,Gujarat,Ahmedabad,"SAC ISRO Bopal, Ahmedabad - IITM",2026-11-25 14:00:00,23.041137,72.456691,PM2.5,31.0,315.0,159.0
+India,Gujarat,Ahmedabad,"SAC ISRO Bopal, Ahmedabad - IITM",2026-11-25 14:00:00,23.041137,72.456691,PM10,39.0,221.0,132.0
+India,Gujarat,Ahmedabad,"SAC ISRO Bopal, Ahmedabad - IITM",2026-11-25 14:00:00,23.041137,72.456691,OZONE,5.0,35.0,14.0
+India,Gujarat,Ahmedabad,"Rakhial, Ahmedabad - IITM",2026-11-25 14:00:00,23.016834,72.625775,CO,18.0,28.0,25.0
+India,Gujarat,Ahmedabad,"SVPI Airport Hansol, Ahmedabad - IITM",2026-11-25 14:00:00,23.076793,72.627874,SO2,12.0,28.0,17.0
+India,Gujarat,Ahmedabad,"SAC ISRO Satellite, Ahmedabad - IITM",2026-11-25 14:00:00,23.023389,72.515201,PM2.5,46.0,380.0,120.0
+India,Gujarat,Ahmedabad,"SAC ISRO Satellite, Ahmedabad - IITM",2026-11-25 14:00:00,23.023389,72.515201,NH3,2.0,15.0,8.0
+India,Gujarat,Ahmedabad,"SAC ISRO Satellite, Ahmedabad - IITM",2026-11-25 14:00:00,23.023389,72.515201,CO,2.0,16.0,10.0
+India,Gujarat,Ahmedabad,"Maninagar, Ahmedabad - GPCB",2026-11-25 14:00:00,23.002657,72.591912,PM2.5,27.0,465.0,136.0
+India,Gujarat,Ahmedabad,"Maninagar, Ahmedabad - GPCB",2026-11-25 14:00:00,23.002657,72.591912,PM10,24.0,500.0,130.0
+India,Gujarat,Bhavnagar,"Vidhyanagar, Bhavnagar - Nexteng Enviro",2026-11-25 14:00:00,21.755417,72.139056,PM2.5,79.0,303.0,154.0
+India,Gujarat,Bhavnagar,"Vidhyanagar, Bhavnagar - Nexteng Enviro",2026-11-25 14:00:00,21.755417,72.139056,NO2,24.0,73.0,57.0
+India,Gujarat,Gandhinagar,"Sector-10, Gandhinagar - GPCB",2026-11-25 14:00:00,23.221714,72.654328,PM10,64.0,482.0,152.0
+India,Gujarat,Gandhinagar,"Sector-10, Gandhinagar - GPCB",2026-11-25 14:00:00,23.221714,72.654328,NO2,10.0,16.0,13.0
+India,Gujarat,Gandhinagar,"Sector-10, Gandhinagar - GPCB",2026-11-25 14:00:00,23.221714,72.654328,NH3,1.0,1.0,1.0
+India,Gujarat,Gandhinagar,"Sector-10, Gandhinagar - GPCB",2026-11-25 14:00:00,23.221714,72.654328,CO,32.0,36.0,33.0
+India,Gujarat,Gandhinagar,"GIFT City, Gandhinagar - IITM",2026-11-25 14:00:00,23.163798,72.677768,PM10,93.0,304.0,157.0
+India,Gujarat,Gandhinagar,"GIFT City, Gandhinagar - IITM",2026-11-25 14:00:00,23.163798,72.677768,NO2,19.0,189.0,68.0
+India,Gujarat,Gandhinagar,"GIFT City, Gandhinagar - IITM",2026-11-25 14:00:00,23.163798,72.677768,NH3,3.0,9.0,5.0
+India,Gujarat,Gandhinagar,"GIFT City, Gandhinagar - IITM",2026-11-25 14:00:00,23.163798,72.677768,CO,14.0,27.0,19.0
+India,Gujarat,Nandesari,"GIDC, Nandesari - Nandesari Ind. Association",2026-11-25 14:00:00,22.410802,73.097923,CO,15.0,37.0,26.0
+India,Gujarat,Nandesari,"GIDC, Nandesari - Nandesari Ind. Association",2026-11-25 14:00:00,22.410802,73.097923,OZONE,,,
+India,Gujarat,Rajkot,"Mavdi, Rajkot - Nexteng Enviro ",2026-11-25 14:00:00,22.248853,70.776774,PM2.5,63.0,189.0,98.0
+India,Gujarat,Rajkot,"Mavdi, Rajkot - Nexteng Enviro ",2026-11-25 14:00:00,22.248853,70.776774,PM10,61.0,165.0,109.0
+India,Gujarat,Surat,"Science Center, Surat - SMC",2026-11-25 14:00:00,21.170046,72.795405,SO2,19.0,23.0,21.0
+India,Gujarat,Surat,"Science Center, Surat - SMC",2026-11-25 14:00:00,21.170046,72.795405,CO,101.0,103.0,102.0
+India,Gujarat,Surat,"Science Center, Surat - SMC",2026-11-25 14:00:00,21.170046,72.795405,OZONE,,,
+India,Gujarat,Vadodara,"Bapunagar, Vadodara - Nexteng Enviro",2026-11-25 14:00:00,22.320153,73.216285,PM2.5,16.0,316.0,114.0
+India,Gujarat,Vadodara,"Bapunagar, Vadodara - Nexteng Enviro",2026-11-25 14:00:00,22.320153,73.216285,OZONE,5.0,8.0,6.0
+India,Gujarat,Vapi,"Phase-1 GIDC, Vapi - GPCB",2026-11-25 14:00:00,20.362421,72.918013,PM10,63.0,102.0,81.0
+India,Gujarat,Ahmedabad,"Chandkheda, Ahmedabad - IITM",2026-11-25 14:00:00,23.107969,72.574648,NH3,3.0,14.0,6.0
